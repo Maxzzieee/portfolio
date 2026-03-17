@@ -1,0 +1,72 @@
+[
+  {
+    "id": "doc-extraction",
+    "title": "Document Extraction System",
+    "company": "Zhenghe Logistics",
+    "estimatedAnnualValue": "SGD $72,000 – $96,000",
+    "summary": "Automated PDF data entry across Logistics, Accounts, and Transport departments. Replaced 3 staff spending 3-4 hours/week each on manual data entry.",
+    "impact": [
+      "Eliminated manual PDF data entry across 3 departments",
+      "Saved estimated 9-12 hours of staff time per week",
+      "Reduced data entry errors and improved consistency"
+    ],
+    "tags": ["Automation", "Operations", "Internal Tool"]
+  },
+  {
+    "id": "zhl-crm",
+    "title": "ZHL CRM — Freight Lead CRM",
+    "company": "Zhenghe Logistics",
+    "estimatedAnnualValue": "SGD $60,000 – $120,000+",
+    "summary": "Built a lightweight internal CRM to give sales and operations a single source of truth for pipeline health, follow-ups, and revenue outcomes. Value split between time saved and revenue protected from leads not lost to follow-up failures.",
+    "impact": [
+      "Centralised tracking of all active, won, and lost leads",
+      "Clear ownership and status across the sales pipeline",
+      "Automated 'bump' logic to surface stalled leads",
+      "Logic-based parsing to turn messy email threads into structured lead data",
+      "Visibility into revenue won, projected, and lost"
+    ],
+    "tags": ["CRM", "Sales Operations", "Automation"]
+  },
+  {
+    "id": "freight-estimator",
+    "title": "Freight Quote Estimator",
+    "company": "Zhenghe Logistics",
+    "estimatedAnnualValue": "SGD $18,000 – $40,000",
+    "summary": "Customer-facing RFQ portal that restructured how leads enter the business by collecting complete shipment details upfront. Single-page HTML/JS form with frosted glass UI, country dropdowns, dynamic cargo options, and Formspree email relay.",
+    "impact": [
+      "Reduced enquiry clarification from 4–5 days to ~3 hours",
+      "Cut internal handover time from hours to seconds",
+      "Enabled same-day pricing instead of delayed follow-ups",
+      "Shifted sales time from data chasing to actual closing"
+    ],
+    "tags": ["Full-Stack", "Lead Generation", "UX Design"],
+    "liveUrl": "https://www.zhenghelogistics.com/estimator"
+  },
+  {
+    "id": "social-growth",
+    "title": "Social Media Growth System",
+    "company": "Zhenghe Logistics",
+    "estimatedAnnualValue": null,
+    "summary": "Systematic approach to social media as a growth lever — building visibility, trust, and long-term demand through consistent positioning, content quality, and performance-driven scaling.",
+    "impact": [
+      "Scaled organic reach by 20x+ in under a year with minimal ad spend",
+      "Nearly doubled monthly impressions through content and positioning realignment",
+      "Built repeatable social media workflows across logistics and recruitment contexts",
+      "Drove sustained engagement growth without trend-chasing or heavy paid media"
+    ],
+    "tags": ["Social Media", "Growth", "Content Strategy"]
+  },
+  {
+    "id": "mow-campaigns",
+    "title": "MOW Foodwagon Launch Campaigns",
+    "company": "MOW Foodwagon PTE LTD",
+    "estimatedAnnualValue": null,
+    "summary": "Led marketing for a food truck startup from launch. Built visual identity and ran targeted social campaigns on a shoestring budget.",
+    "impact": [
+      "Generated 120+ warm leads with ~$500 total ad spend",
+      "Designed full visual identity from scratch",
+      "Built brand awareness through organic and paid social"
+    ],
+    "tags": ["Startup", "Branding", "Paid Social"]
+  }
+]

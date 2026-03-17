@@ -1,0 +1,45 @@
+{
+  "categories": [
+    {
+      "name": "Marketing & Growth",
+      "skills": [
+        { "name": "Social Media Marketing", "level": "Professional" },
+        { "name": "Search Engine Optimisation (SEO)", "level": "Professional" },
+        { "name": "Content Strategy", "level": "Professional" },
+        { "name": "Digital Marketing Analytics", "level": "Intermediate" },
+        { "name": "Branding & Positioning", "level": "Intermediate" },
+        { "name": "Email Marketing", "level": "Intermediate" },
+        { "name": "Paid Social (Facebook/Instagram Ads)", "level": "Intermediate" }
+      ]
+    },
+    {
+      "name": "Systems & Tools Built",
+      "skills": [
+        { "name": "Internal CRM (ZHL CRM)", "level": "Built from scratch" },
+        { "name": "Freight Quote Estimator", "level": "Built from scratch" },
+        { "name": "Document Extraction System", "level": "Built from scratch" },
+        { "name": "Analytics Frameworks", "level": "Built from scratch" }
+      ]
+    },
+    {
+      "name": "Technical",
+      "skills": [
+        { "name": "HTML / CSS / JavaScript", "level": "Working proficiency" },
+        { "name": "UI/UX Design", "level": "Working proficiency" },
+        { "name": "Website Design & Optimisation", "level": "Working proficiency" },
+        { "name": "Google Analytics 4", "level": "Certified" }
+      ]
+    },
+    {
+      "name": "Platforms",
+      "skills": [
+        { "name": "LinkedIn", "level": "" },
+        { "name": "Instagram", "level": "" },
+        { "name": "Facebook", "level": "" },
+        { "name": "Google Analytics", "level": "" },
+        { "name": "Formspree", "level": "" },
+        { "name": "Canva", "level": "" }
+      ]
+    }
+  ]
+}

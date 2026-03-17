@@ -1,0 +1,50 @@
+[
+  {
+    "id": "zhenghe",
+    "company": "Zhenghe Logistics",
+    "role": "Marketing Executive",
+    "location": "Singapore",
+    "startDate": "Mar 2025",
+    "endDate": "Present",
+    "highlights": [
+      "Independently led the company's digital marketing efforts, building its first digital presence and growing organic reach by nearly 26x in 9 months with no ad spend",
+      "Designed and executed a multi-channel content strategy (LinkedIn, Instagram, Facebook), achieving a +188% increase in Instagram reach",
+      "Created and managed The Trusted Route, a weekly thought-leadership series, repurposed into SEO blogs for long-term visibility",
+      "Led brand positioning to strengthen Singapore HQ identity and ASEAN–Indonesia trade presence",
+      "Built the company's first analytics framework, tracking reach, engagement, and profile visits to measure brand awareness",
+      "Redesigned and optimised the corporate website end-to-end, including keyword research and on-page SEO",
+      "Built ZHL's first full-stack logistics cost estimator: designed end-to-end UI/UX, back-end, and CRM integration to automate freight quotations and boost inbound leads"
+    ]
+  },
+  {
+    "id": "bgc",
+    "company": "BGC Group PTE LTD",
+    "role": "Marketing Intern",
+    "location": "Singapore",
+    "startDate": "Oct 2024",
+    "endDate": "Jan 2025",
+    "highlights": [
+      "Spearheaded social media marketing strategy, driving monthly impressions growth from 46K to 85K",
+      "Managed key relationship with external SEO agency, coordinating keyword optimisation and CPC maximisation",
+      "Designed and implemented targeted email marketing campaigns with lead-nurturing funnels aligned with business objectives",
+      "Collaborated with Marketing Manager to reinforce brand consistency across messaging, visuals, and customer touchpoints"
+    ]
+  },
+  {
+    "id": "mow",
+    "company": "MOW Foodwagon PTE LTD",
+    "role": "Marketing Manager",
+    "location": "Singapore",
+    "startDate": "Sep 2022",
+    "endDate": "Sep 2024",
+    "highlights": [
+      "Led branding and marketing for a food truck startup from the launch stage",
+      "Designed the full visual identity, including truck collaterals, menus, and digital assets",
+      "Created visual and written content for social media, driving brand awareness and engagement",
+      "Planned and executed paid Facebook and Instagram ad campaigns on a limited budget",
+      "Generated 120+ warm leads with ~$500 in ad spend through targeted social campaigns",
+      "Assisted with basic SEO and website content optimization to improve online visibility",
+      "Conducted informal market and audience research to guide content and promotional strategies"
+    ]
+  }
+]
